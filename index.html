@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Afrad Mohamed — Développeur Web Full Stack</title>
+  <meta name="description" content="Portfolio d'Afrad Mohamed, élève ingénieur en Génie Informatique (Big Data &amp; Intelligence Artificielle) à UniversiaPolis (Agadir), développeur web Full Stack — React, Laravel, Node.js. À la recherche d'un stage PFA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Preloader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-logo">AM<span class="accent">.</span></span>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress"></div>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Nav -->
+  <header class="nav">
+    <a href="#home" class="logo">AM<span class="accent">.</span></a>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#experience">Parcours</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="assets/CV_Mohamed_Afrad.pdf" class="btn btn-small" download>CV</a>
+    <button class="burger" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="hero-badge reveal"><span class="pulse"></span> Disponible pour un stage PFA</p>
+        <p class="hero-hello reveal">Bonjour, je suis</p>
+        <h1 class="hero-name">
+          <span class="split">Afrad</span>
+          <span class="split accent-grad">Mohamed</span>
+        </h1>
+        <h2 class="hero-role reveal">
+          <span class="mono">&lt;</span><span id="typed"></span><span class="caret">|</span><span class="mono">/&gt;</span>
+        </h2>
+        <p class="hero-desc reveal">
+          Élève ingénieur en <strong>Génie Informatique — Big Data &amp; IA</strong> à UniversiaPolis — Agadir.
+          Je conçois et développe des applications web complètes, de l'interface React
+          jusqu'à l'API et la base de données.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#projects" class="btn magnetic">Voir mes projets</a>
+          <a href="#contact" class="btn btn-ghost magnetic">Me contacter</a>
+        </div>
+        <div class="hero-social reveal">
+          <a href="https://github.com/Afradmed-WD" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.3 2.8.1 3.1.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg>
+          </a>
+          <a href="mailto:mohamedafrad38@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.4 7l6.6 4.4L18.6 7H5.4z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="photo-wrap tilt">
+          <div class="photo-ring"></div>
+          <img src="assets/photo.jpg" alt="Afrad Mohamed" class="photo" />
+          <div class="float-chip chip-1"><span>◆</span> React</div>
+          <div class="float-chip chip-2"><span>▲</span> Laravel</div>
+          <div class="float-chip chip-3"><span>⬢</span> Node.js</div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-down" aria-label="Défiler"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span>React.js</span><span>✦</span><span>Laravel</span><span>✦</span><span>Node.js</span><span>✦</span><span>Angular</span><span>✦</span><span>MySQL</span><span>✦</span><span>MongoDB</span><span>✦</span><span>Flutter</span><span>✦</span><span>Tailwind CSS</span><span>✦</span><span>Java</span><span>✦</span><span>Git</span><span>✦</span>
+        <span>React.js</span><span>✦</span><span>Laravel</span><span>✦</span><span>Node.js</span><span>✦</span><span>Angular</span><span>✦</span><span>MySQL</span><span>✦</span><span>MongoDB</span><span>✦</span><span>Flutter</span><span>✦</span><span>Tailwind CSS</span><span>✦</span><span>Java</span><span>✦</span><span>Git</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <span class="section-num">01</span>
+        <h2>À propos</h2>
+        <span class="line"></span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Je m'appelle <strong>Afrad Mohamed</strong>, étudiant en <strong>2ᵉ année du cycle d'ingénieur
+            en Génie Informatique, filière Big Data &amp; Intelligence Artificielle</strong> à UniversiaPolis, après un <strong>DTS Développement Digital — option Full Stack</strong>
+            à l'ISTA Agadir.
+          </p>
+          <p>
+            Passionné par le développement web, j'aime transformer une idée en application concrète :
+            interfaces dynamiques en <span class="hl">React</span> ou <span class="hl">Angular</span>,
+            APIs REST avec <span class="hl">Laravel</span> et <span class="hl">Node.js</span>,
+            et bases de données <span class="hl">MySQL</span> / <span class="hl">MongoDB</span>.
+          </p>
+          <p>
+            Mes stages et projets m'ont appris à travailler en équipe avec Git et en méthode Agile.
+            Je recherche aujourd'hui un <strong>stage PFA</strong> pour mettre ces compétences au service d'une équipe.
+          </p>
+          <ul class="soft-skills">
+            <li>Esprit d'équipe</li>
+            <li>Autonomie</li>
+            <li>Rigueur</li>
+            <li>Résolution de problèmes</li>
+            <li>Organisation</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="stat-card reveal tilt"><span class="stat-num" data-count="3">0</span><span class="stat-label">Stages réalisés</span></div>
+          <div class="stat-card reveal tilt"><span class="stat-num" data-count="5" data-suffix="+">0</span><span class="stat-label">Projets full stack</span></div>
+          <div class="stat-card reveal tilt"><span class="stat-num" data-count="15" data-suffix="+">0</span><span class="stat-label">Technologies</span></div>
+          <div class="stat-card reveal tilt"><span class="stat-num" data-count="3">0</span><span class="stat-label">Langues parlées</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <span class="section-num">02</span>
+        <h2>Compétences</h2>
+        <span class="line"></span>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal tilt">
+          <div class="skill-icon">◧</div>
+          <h3>Frontend</h3>
+          <div class="bar"><span>React.js</span><div class="track"><i data-w="90"></i></div></div>
+          <div class="bar"><span>Angular</span><div class="track"><i data-w="75"></i></div></div>
+          <div class="bar"><span>Tailwind / Bootstrap</span><div class="track"><i data-w="88"></i></div></div>
+        </div>
+        <div class="skill-card reveal tilt">
+          <div class="skill-icon">⚙</div>
+          <h3>Backend</h3>
+          <div class="bar"><span>Laravel / PHP</span><div class="track"><i data-w="85"></i></div></div>
+          <div class="bar"><span>Node.js / Express</span><div class="track"><i data-w="85"></i></div></div>
+          <div class="bar"><span>Java</span><div class="track"><i data-w="70"></i></div></div>
+        </div>
+        <div class="skill-card reveal tilt">
+          <div class="skill-icon">⛁</div>
+          <h3>Bases de données</h3>
+          <div class="bar"><span>MySQL</span><div class="track"><i data-w="88"></i></div></div>
+          <div class="bar"><span>MongoDB</span><div class="track"><i data-w="72"></i></div></div>
+        </div>
+        <div class="skill-card reveal tilt">
+          <div class="skill-icon">▣</div>
+          <h3>Mobile</h3>
+          <div class="bar"><span>Flutter / Dart</span><div class="track"><i data-w="68"></i></div></div>
+        </div>
+      </div>
+
+      <div class="tags-wrap reveal">
+        <div class="tag-group">
+          <h4>Réseaux &amp; Systèmes</h4>
+          <div class="tags"><span>TCP/IP</span><span>LAN / WAN</span><span>Routage &amp; commutation</span><span>Linux</span><span>Windows</span></div>
+        </div>
+        <div class="tag-group">
+          <h4>Qualité logicielle</h4>
+          <div class="tags"><span>Tests unitaires</span><span>Débogage</span><span>Bonnes pratiques</span></div>
+        </div>
+        <div class="tag-group">
+          <h4>Intelligence Artificielle</h4>
+          <div class="tags"><span>Machine Learning</span><span>IA générative</span></div>
+        </div>
+        <div class="tag-group">
+          <h4>Outils &amp; Méthodes</h4>
+          <div class="tags"><span>Git / GitHub</span><span>VS Code</span><span>Agile</span><span>Power BI</span><span>MS Office</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / EDUCATION -->
+    <section id="experience" class="section">
+      <div class="section-head reveal">
+        <span class="section-num">03</span>
+        <h2>Parcours</h2>
+        <span class="line"></span>
+      </div>
+
+      <div class="tabs reveal">
+        <button class="tab active" data-tab="exp">Expériences</button>
+        <button class="tab" data-tab="edu">Formation</button>
+        <span class="tab-indicator"></span>
+      </div>
+
+      <div class="timeline-wrap">
+        <ol class="timeline active" id="exp">
+          <li class="tl-item reveal">
+            <span class="tl-date">Juil. – Août 2026 · 2 mois</span>
+            <h3>Développeur Full Stack — Stage</h3>
+            <p class="tl-place">Plateforme de management de syndic</p>
+            <ul>
+              <li>Développement d'une plateforme de gestion de copropriétés.</li>
+              <li>Conception et intégration des modules : résidences, copropriétaires, charges, paiements, réclamations.</li>
+              <li>Développement full stack (React · Node.js / Express · MySQL) et gestion des données.</li>
+            </ul>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-date">2025 · 2 mois</span>
+            <h3>Développeur Full Stack — Stage</h3>
+            <p class="tl-place">Vala Bleu</p>
+            <ul>
+              <li>Développement d'interfaces utilisateur dynamiques avec React.js.</li>
+              <li>Création et maintenance d'APIs REST avec Laravel.</li>
+              <li>Gestion de bases de données MySQL, collaboration en équipe avec Git / GitHub.</li>
+            </ul>
+          </li>
+          <li class="tl-item reveal">
+            <span class="tl-date">2025 · 1 mois</span>
+            <h3>Développeur Frontend — Stage</h3>
+            <p class="tl-place">developpeur-informatique.ma</p>
+            <ul>
+              <li>Développement de composants frontend avec Angular.</li>
+              <li>Intégration de maquettes UI/UX avec Tailwind CSS et Bootstrap.</li>
+              <li>Optimisation des performances, participation aux réunions Agile.</li>
+            </ul>
+          </li>
+        </ol>
+
+        <ol class="timeline" id="edu">
+          <li class="tl-item">
+            <span class="tl-date">2025 – Aujourd'hui</span>
+            <h3>Cycle d'ingénieur — Génie Informatique</h3>
+            <p class="tl-place">UniversiaPolis, Agadir · Filière Big Data &amp; Intelligence Artificielle · 2ᵉ année du cycle</p>
+          </li>
+          <li class="tl-item">
+            <span class="tl-date">2023 – 2025</span>
+            <h3>DTS Développement Digital — Full Stack (Bac+2)</h3>
+            <p class="tl-place">ISTA Agadir · OFPPT</p>
+            <ul><li>PFE : plateforme de location de voitures (espace client, dashboard admin, réservations).</li></ul>
+          </li>
+          <li class="tl-item">
+            <span class="tl-date">2022</span>
+            <h3>Baccalauréat — Sciences Physiques (PC)</h3>
+            <p class="tl-place">Lycée Amrou Bnou Laas</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <span class="section-num">04</span>
+        <h2>Projets</h2>
+        <span class="line"></span>
+      </div>
+
+      <div class="filters reveal">
+        <button class="filter active" data-filter="all">Tous</button>
+        <button class="filter" data-filter="react">React</button>
+        <button class="filter" data-filter="node">Node.js</button>
+        <button class="filter" data-filter="laravel">Laravel</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Syndic -->
+        <article class="project featured reveal" data-cat="react node">
+          <div class="project-media mock-syndic">
+            <div class="mock-window browser" data-slider>
+              <div class="mock-bar">
+                <i></i><i></i><i></i>
+                <span class="url">syndicpro.ma/<b class="url-path">dashboard</b></span>
+              </div>
+              <div class="slides">
+                <img src="assets/syndic/dashboard.jpg" alt="SyndicPro — Tableau de bord" data-path="dashboard" class="active" />
+                <img src="assets/syndic/appartements.jpg" alt="SyndicPro — Appartements" data-path="appartements" loading="lazy" />
+                <img src="assets/syndic/paiements.jpg" alt="SyndicPro — Paiements" data-path="paiements" loading="lazy" />
+                <img src="assets/syndic/factures.jpg" alt="SyndicPro — Factures" data-path="factures" loading="lazy" />
+                <img src="assets/syndic/reclamations.jpg" alt="SyndicPro — Réclamations" data-path="reclamations" loading="lazy" />
+                <img src="assets/syndic/login.jpg" alt="SyndicPro — Connexion" data-path="login" loading="lazy" />
+              </div>
+              <div class="slide-dots"></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-label">Stage 2026 · Projet phare</span>
+            <h3>Plateforme Web de Management de Syndic</h3>
+            <p>
+              Application full stack de gestion des copropriétés : résidences, appartements, copropriétaires,
+              charges, dépenses, paiements, factures, réclamations, annonces et rapports. Authentification
+              sécurisée par JWT, génération de factures PDF et tableau de bord statistique.
+            </p>
+            <ul class="stack"><li>React 19</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>JWT</li><li>PDFKit</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/Afradmed-WD/Gestion_syndic" target="_blank" rel="noopener">Code source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Agacar -->
+        <article class="project featured reverse reveal" data-cat="react laravel">
+          <div class="project-media mock-syndic mock-agacar">
+            <div class="mock-window browser" data-slider>
+              <div class="mock-bar">
+                <i></i><i></i><i></i>
+                <span class="url">agacar.ma/<b class="url-path">accueil</b></span>
+              </div>
+              <div class="slides">
+                <img src="assets/agacar/accueil.jpg" alt="Agacar — Accueil" data-path="accueil" class="active" />
+                <img src="assets/agacar/flotte.jpg" alt="Agacar — Véhicules populaires" data-path="populaires" loading="lazy" />
+                <img src="assets/agacar/vehicules.jpg" alt="Agacar — Nos véhicules" data-path="vehicules" loading="lazy" />
+                <img src="assets/agacar/reservation.jpg" alt="Agacar — Réservation" data-path="reservation" loading="lazy" />
+                <img src="assets/agacar/accueil2.jpg" alt="Agacar — Comment ça marche" data-path="comment-ca-marche" loading="lazy" />
+              </div>
+              <div class="slide-dots"></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-label">PFE Bac+2 · ISTA</span>
+            <h3>Agacar — Location de Voitures</h3>
+            <p>
+              Plateforme web complète de réservation et de gestion de véhicules à Agadir : catalogue
+              (Dacia, Peugeot, Renault), réservation en ligne, espace client, tableau de bord administrateur
+              et gestion des réservations.
+            </p>
+            <ul class="stack"><li>Laravel</li><li>Blade</li><li>React</li><li>MySQL</li><li>Tailwind</li></ul>
+            <div class="project-links">
+              <a href="https://github.com/Afradmed-WD/LocationVoiture1" target="_blank" rel="noopener">Code source ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Smaller cards -->
+        <div class="cards">
+          <article class="card reveal tilt" data-cat="react node">
+            <div class="card-top"><span class="folder">📚</span><span class="badge-wip">En cours</span></div>
+            <h3>Plateforme E-Learning de Langues</h3>
+            <p>Application d'apprentissage des langues : cours interactifs, suivi de progression, quiz et exercices.</p>
+            <ul class="stack"><li>React</li><li>Node.js</li><li>MongoDB</li></ul>
+          </article>
+
+          <article class="card reveal tilt" data-cat="node">
+            <div class="card-top"><span class="folder">🛒</span>
+              <a href="https://github.com/Afradmed-WD/Ecommerce_Pr" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
+            <h3>Site E-commerce</h3>
+            <p>Boutique en ligne : catalogue produits, panier et gestion des commandes.</p>
+            <ul class="stack"><li>JavaScript</li><li>Node.js</li></ul>
+          </article>
+
+          <article class="card reveal tilt" data-cat="node">
+            <div class="card-top"><span class="folder">📖</span>
+              <a href="https://github.com/Afradmed-WD/expressBookReviews" target="_blank" rel="noopener" aria-label="GitHub">↗</a></div>
+            <h3>Book Reviews API</h3>
+            <p>API REST de critiques de livres avec authentification par session/JWT — projet final IBM Node.js.</p>
+            <ul class="stack"><li>Node.js</li><li>Express</li><li>JWT</li></ul>
+          </article>
+        </div>
+      </div>
+
+      <div class="more reveal">
+        <a href="https://github.com/Afradmed-WD" target="_blank" rel="noopener" class="btn btn-ghost magnetic">Tous mes projets sur GitHub ↗</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head center reveal">
+        <span class="section-num">05</span>
+        <h2>Travaillons ensemble</h2>
+      </div>
+      <p class="contact-text reveal">
+        Je recherche un <strong>stage PFA</strong> en développement web / logiciel.
+        Une opportunité, une question ou simplement envie d'échanger ? Ma boîte mail est toujours ouverte.
+      </p>
+      <a href="mailto:mohamedafrad38@gmail.com" class="btn btn-big magnetic reveal">Dites bonjour 👋</a>
+
+      <div class="contact-cards">
+        <a class="contact-card reveal tilt" href="mailto:mohamedafrad38@gmail.com">
+          <span class="cc-icon">✉</span><span class="cc-label">Email</span><span class="cc-val">mohamedafrad38@gmail.com</span>
+        </a>
+        <a class="contact-card reveal tilt" href="https://github.com/Afradmed-WD" target="_blank" rel="noopener">
+          <span class="cc-icon">⌘</span><span class="cc-label">GitHub</span><span class="cc-val">github.com/Afradmed-WD</span>
+        </a>
+        <div class="contact-card reveal tilt">
+          <span class="cc-icon">⌖</span><span class="cc-label">Localisation</span><span class="cc-val">Agadir, Maroc</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Conçu &amp; développé par <strong>Afrad Mohamed</strong> · © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
